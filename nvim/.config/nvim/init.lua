@@ -937,6 +937,23 @@ do
     -- Shows a signature help window while you type arguments for a function
     signature = { enabled = true },
   }
+
+  vim.pack.add { gh 'zbirenbaum/copilot.lua' }
+  require('copilot').setup {
+    suggestion = {
+      enabled = true,
+      auto_trigger = false,
+      hide_during_completion = true,
+      trigger_on_accept = true,
+      keymap = {
+        accept = '<M-y>',
+        next = '<M-n>',
+        prev = '<M-p>',
+        dismiss = '<esc>',
+      },
+    },
+    panel = { enabled = false },
+  }
 end
 
 -- ============================================================
@@ -1030,4 +1047,3 @@ end
 
 -- The line beneath this is called `modeline`. See `:help modeline`
 -- vim: ts=2 sts=2 sw=2 et
-
