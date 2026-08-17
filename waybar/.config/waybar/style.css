@@ -28,6 +28,7 @@ tooltip {
 #wireplumber,
 #network,
 #custom-discord,
+#idle_inhibitor,
 #battery,
 #backlight,
 #tray,
@@ -37,6 +38,14 @@ tooltip {
   margin: 6px 4px;
   padding: 4px 10px;
   border-radius: 8px;
+}
+
+#idle_inhibitor.activated {
+  color: @gold;
+}
+
+#idle_inhibitor.deactivated {
+  color: @muted;
 }
 
 #workspaces {

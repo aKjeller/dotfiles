@@ -5,7 +5,7 @@
 
   "modules-left": ["sway/workspaces", "sway/scratchpad", "mpris"],
   "modules-center": ["clock", "custom/notification"],
-  "modules-right": ["custom/discord", "backlight", "network", "cpu", "memory", "temperature", "wireplumber", "battery", "tray"],
+  "modules-right": ["idle_inhibitor", "custom/discord", "backlight", "network", "cpu", "memory", "temperature", "wireplumber", "battery", "tray"],
 
 
   "sway/workspaces": {
@@ -16,6 +16,16 @@
 
   "tray": {
       "spacing": 10
+  },
+
+  "idle_inhibitor": {
+    "format": "{icon}",
+    "format-icons": {
+      "activated": "󰅶 on",
+      "deactivated": "󰾪 off"
+    },
+    "tooltip-format-activated": "Coffee mode: idle inhibition enabled",
+    "tooltip-format-deactivated": "Coffee mode: idle inhibition disabled"
   },
 
   "mpris": {

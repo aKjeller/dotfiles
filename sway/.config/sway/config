@@ -253,8 +253,14 @@ bindsym $mod+r mode "resize"
 # Start Waybar instead of swaybar.
 exec_always --no-startup-id sh -c 'pkill -x waybar; waybar'
 
-# Start kanshi and avoid duplicates on sway startup.
-exec --no-startup-id sh -c 'pkill -x kanshi; kanshi'
+# Lock after 5 minutes of inactivity.
+exec --no-startup-id swayidle -w timeout 300 'swaylock -f -C ~/.config/swaylock/config'
+
+# Suspend after 30 minutes of inactivity.
+exec --no-startup-id swayidle -w timeout 1800 'systemctl suspend'
+
+# Start kanshi and avoid duplicates on config reload.
+exec_always --no-startup-id sh -c 'pkill -x kanshi; kanshi'
 
 
 # fix xdg-desktop-portal
