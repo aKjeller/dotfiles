@@ -26,6 +26,8 @@ hl.monitor({
 	mode = "5120x2160@120hz",
 	position = "auto",
 	scale = "1.25",
+	bitdepth = 10,
+	-- cm = "auto",
 })
 
 hl.config({
@@ -138,6 +140,9 @@ hl.config({
 
 	animations = {
 		enabled = true,
+	},
+	render = {
+		cm_auto_hdr = true,
 	},
 })
 
@@ -300,6 +305,8 @@ hl.bind(mainMod .. " + SHIFT + H", hl.dsp.window.move({ direction = "left" }))
 hl.bind(mainMod .. " + SHIFT + L", hl.dsp.window.move({ direction = "right" }))
 hl.bind(mainMod .. " + SHIFT + K", hl.dsp.window.move({ direction = "up" }))
 hl.bind(mainMod .. " + SHIFT + J", hl.dsp.window.move({ direction = "down" }))
+
+hl.bind(mainMod .. " + SHIFT + S", hl.dsp.exec_cmd("/home/kjeller/personal/scripts/screenshot"))
 
 -- Switch workspaces with mainMod + [0-9]
 -- Move active window to a workspace with mainMod + SHIFT + [0-9]
