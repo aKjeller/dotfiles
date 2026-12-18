@@ -820,6 +820,24 @@ do
 end
 
 -- ============================================================
+-- SECTION 6B: INTELLIJ LSP (Java/Kotlin)
+-- ============================================================
+do
+	vim.pack.add({
+		gh("JetBrains/intellij-lsp.nvim"),
+		-- Optional, only needed for run/debug:
+		-- gh 'mfussenegger/nvim-dap',
+	})
+
+	require("intellij-lsp").setup({
+		accept_eula = true, -- only after reading the bundle EULA
+		region = "europe", -- africa|americas|apac|china|europe|middle_east|oceania
+		data_sharing = "none", -- full|anonymous|none
+		-- default_sdk = '/path/to/jdk-21',
+	})
+end
+
+-- ============================================================
 -- SECTION 7: FORMATTING
 -- conform.nvim setup and keymap
 -- ============================================================
